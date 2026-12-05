@@ -6,7 +6,7 @@ window.contenidoPortafolio = {
     "grupo": "",
     "numero_equipo": "",
     "identidad_autoria": "",
-    "colaboracion": "Las contribuciones documentadas abarcan la simulación de dimensiones, el diseño del sistema de recuperación, las pruebas experimentales, el análisis de datos, la elaboración de prototipos y bitácoras, y la comunicación del proyecto mediante la landing page. La aportación del quinto integrante está pendiente de incorporar.",
+    "colaboracion": "Las contribuciones del equipo abarcan la simulación de dimensiones, el diseño de la ojiva y las aletas en SolidWorks, el desarrollo del sistema de recuperación, las pruebas experimentales, el registro y análisis de datos, la elaboración de prototipos y bitácoras, y la comunicación del proyecto mediante contenido audiovisual y la landing page.",
     "ruta_1": "",
     "ruta_2": "",
     "ruta_3": "",
@@ -58,7 +58,11 @@ window.contenidoPortafolio = {
     "sebastian_presentacion": "Estudiante de primer semestre de Ingeniería Industrial en el Tecnológico de Monterrey, Campus Sinaloa.",
     "sebastian_contribucion": "Contribuyó en el análisis de datos, la experimentación con paracaídas, la elaboración de prototipos de componentes del cohete, la realización de lanzamientos de prueba con motores, la elaboración de sus respectivas bitácoras y la elaboración de la landing page del equipo.",
     "sebastian_intereses": "Sus intereses académicos incluyen la optimización de procesos y la aplicación de la tecnología en la ingeniería.",
-    "sebastian_aspiraciones": "Aspira a desarrollarse profesionalmente en el sector industrial y contribuir a la mejora de procesos productivos."
+    "sebastian_aspiraciones": "Aspira a desarrollarse profesionalmente en el sector industrial y contribuir a la mejora de procesos productivos.",
+    "abril_presentacion": "Estudiante de primer semestre de Ingeniería Física Industrial en el Tecnológico de Monterrey, Campus Sinaloa.",
+    "abril_contribucion": "Contribuyó en el diseño de la ojiva y las aletas mediante SolidWorks. Asimismo, aportó ideas para la landing page y participó en los lanzamientos experimentales registrando datos y grabando contenido, entre otras tareas.",
+    "abril_intereses": "Sus intereses académicos incluyen el diseño de sistemas de propulsión y la aeronáutica.",
+    "abril_aspiraciones": "Aspira a realizar aportaciones a la ingeniería de los sistemas aéreos en un futuro."
   },
   "medios": {
     "equipo_grupal": {
