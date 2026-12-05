@@ -1,0 +1,1 @@
+Coloca aquí únicamente fotografías, videos, gráficas y reportes reales autorizados. Configura las rutas en contenido.js. No se incluyen evidencias de ejemplo.
